@@ -1,6 +1,6 @@
-**About us**
-Kate Carey
-_Masters HCI 2017_
+#About us
+##Kate Carey
+###_Masters HCI 2017_
 [Portfolio](https://www.katecarey.me/)
 
 Mark Micheli
