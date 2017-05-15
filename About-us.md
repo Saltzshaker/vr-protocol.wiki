@@ -1,26 +1,24 @@
-#About us
-##Kate Carey
-###_Masters HCI 2017_
-[Portfolio](https://www.katecarey.me/)
+**About us**  
+Kate Carey  
+_Masters HCI 2017_  
+[Portfolio](https://www.katecarey.me/)  
 
-Mark Micheli
-_Masters HCI 2017_ 
+Mark Micheli  
+_Masters HCI 2017_   
 
-Emily Saltz
-_Masters HCI 2017_ 
+Emily Saltz  
+_Masters HCI 2017_   
 
-Jacob Rosenbloom
-_Masters Entertainment Technology 2018_
+Jacob Rosenbloom  
+_Masters Entertainment Technology 2018_  
 
-**Advisors**
-Jessica Hammer
-Assistant Professor
-Human Computer Interaction Institute
-Carnegie Mellon University 
+**Advisors**  
+Jessica Hammer  
+_Assistant Professor_  
+_Human Computer Interaction Institute_  
+_Carnegie Mellon University_   
 
-Judy Oden Choi
-PhD Candidate
-Human Computer Interaction Institute
-Carnegie Mellon University
-
-About the OH!Lab (?)
+Judy Oden Choi  
+_PhD Candidate_  
+_Human Computer Interaction Institute_  
+_Carnegie Mellon University_  
