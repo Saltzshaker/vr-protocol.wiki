@@ -6,11 +6,11 @@ _Masters HCI 2017_
 Mark Micheli  
 _Masters HCI 2017_   
 
-Emily Saltz  
-_Masters HCI 2017_   
-
 Jacob Rosenbloom  
 _Masters Entertainment Technology 2018_  
+
+Emily Saltz  
+_Masters HCI 2017_   
 
 **Advisors**  
 Jessica Hammer  
