@@ -1,4 +1,4 @@
-**About us**  
+**The Research Team**  
 Kate Carey  
 _Masters HCI 2017_  
 [Portfolio](https://www.katecarey.me/)  
