@@ -8,7 +8,7 @@ _Masters HCI 2017_
 
 Jacob Rosenbloom  
 _Masters Entertainment Technology 2018_  
-[[Portfolio|http://www.rosenbloomboom.xyz/
+[[Portfolio|http://www.rosenbloomboom.xyz/]]
 
 Emily Saltz  
 _Masters HCI 2017_   
