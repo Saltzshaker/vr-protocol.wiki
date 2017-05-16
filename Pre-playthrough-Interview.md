@@ -2,7 +2,7 @@ The observer should tell the player about the content they are about to experien
 
 ### Instructions for player #####
 
-“You will be going through this experience [x] times. On the first playthrough, allow yourself to have the full, authentic experience without worrying about observations of any kind.”
+“You will be going through this experience _[x]_ times. On the first playthrough, allow yourself to have the full, authentic experience without worrying about observations of any kind.”
 
 If the segment chosen to play through lacks a tutorial, then the observer may want to inform the player of the controls, unless they would like to see if the controls are intuitive. On a launch screen, the observer should make sure the player’s head-mounted display is fitted comfortably with sound and visuals clearly in focus, and then launch the experience intended for testing. 
 
