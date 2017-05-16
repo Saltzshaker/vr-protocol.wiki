@@ -1,4 +1,4 @@
-# A Guide to User Testing in VR
+# A Researcher's Guide to User Testing in VR
 
 This guide is intended to give researchers in all fields a starting point for running user tests in VR. The contents were developed over three months as a collaboration between graduate students at Carnegie Mellon University in the Human-Computer Interaction Institute and the Entertainment Technology Center. 
 
