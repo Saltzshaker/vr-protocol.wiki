@@ -1,3 +1,10 @@
+# Setup #####
+
+## Technical Setup #####
+
+Ensure that the technical setup is complete.
+
+## Physical Setup ##### 
 This protocol is designed for one facilitator (the observer) and one participant (the player). The room should be setup so that the lighthouses for the Oculus are set up on the opposite side of the room from the screen (figure 1). 
 
 ### Player Position #####
@@ -15,3 +22,18 @@ The observer should take one of the following positions:
 
 The observer should try to keep themselves positioned so that they can see the player’s face.
 If the sound coming from the speakers is interfering with the player’s ability to hear the audio from the headset, then the observer should put on headphones, but only in one ear so they can still hear the player.
+
+# Procedure #####
+
+## Interview Questions ###3#
+
+Each session will take approximately one hour. We recommend you do a minimum of two session per content / experience assessed. Each session is composed of four distinct sections:
+
+20 minutes - Before: Pre-playthrough interview
+15 minutes - During: First playthrough
+25 minutes - After: Post-playthrough interview 
+15 minutes - Optional: Empathy Reflection
+
+
+
+
