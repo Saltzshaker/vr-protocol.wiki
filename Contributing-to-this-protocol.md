@@ -1,1 +1,1 @@
-Instructions
+This wiki repository is open for editing! Please add your testing feedback and experiences under _Other Resources_ in the appropriate part of the protocol.
