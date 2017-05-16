@@ -2,7 +2,7 @@
 
 ## Technical Setup #####
 
-Ensure that the technical setup is complete.
+Ensure that the [Technical Setup](https://github.com/Saltzshaker/vr-protocol/wiki/Technical-Setup) is complete.
 
 ## Physical Setup ##### 
 This protocol is designed for one facilitator (the observer) and one participant (the player). The room should be setup so that the lighthouses for the Oculus are set up on the opposite side of the room from the screen (figure 1). 
@@ -25,7 +25,7 @@ If the sound coming from the speakers is interfering with the player’s ability
 
 # Procedure #####
 
-## Interview Questions ###3#
+## Interview Questions #####
 
 Each session will take approximately one hour. We recommend you do a minimum of two session per content / experience assessed. Each session is composed of four distinct sections:
 
