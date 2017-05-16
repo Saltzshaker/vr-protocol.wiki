@@ -1,0 +1,3 @@
+If time allows, we found it beneficial to run through the same experience with a player multiple times. On subsequent playthroughs, you may ask the player what was different about their experience between playthroughs, and whether they noticed anything new that they overlooked the previous times. 
+
+While this approach can be time prohibitive, we found, particularly when attempting to assess for empathetic learning, player’s are more aware of the nuances of character dynamics in a VR experience the second time through. We suspect this has to do with unfamiliarity with controls and sensory overload during the initial playthrough. 
