@@ -19,9 +19,9 @@ The observer will focus most of their attention on the player to look for reacti
 Though we recommend that a player first go through a VR experience without any predetermined goals or interruptions, several methods have been used to measure players’ in-the-moment feelings of presence and immersion. In addition, though they involve significantly more setup and interpretation, unobtrusive biofeedback devices such as wristbands are promising methods for measuring the sensory reactions of players in real time. 
  
  - Continuous measures 
-     * Hand-operated slider to indicate moment-to-moment presence3  
-     * Presence Counter: user records transition from virtual to real world4
+     * Hand-operated slider to indicate moment-to-moment presence<sup>3</sup>  
+     * Presence Counter: user records transition from virtual to real world<sup>4</sup>
  - Physiological
-     * Reflex responses4
-     * Skin conductance and heart rate4
+     * Reflex responses<sup>4</sup>
+     * Skin conductance and heart rate<sup>4</sup>
 
