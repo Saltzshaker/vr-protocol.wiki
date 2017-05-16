@@ -1,7 +1,8 @@
 ## A. Feeling Wheel #####
 ![Feeling Wheel](https://lh5.googleusercontent.com/vJfJ_RXnKGLH6UbEJKOH18imbFFFAkELkc3peYBkc8kcV7a-n898rH1pHXeGTajOipt5sCm-dPTWsAF9WquQcLcE-yYn_whwhEenG1jp_tWet6f9sP0fMZwQIqIvIso7AmJ4aJGs)
 
-## B. Identity Assessment Diagram #####![Identity Assessment Diagram](https://lh3.googleusercontent.com/fHbVwEhM-HFGsHOQobxUYZ4U2g-S54Rw8TzHLgePW_ZOxa7E5i-uxlAsvTKYCR2EucP2fA4HkFGJmnAapob8lSZka6IVBegoDpR15kG36n7CMNaUuF3Eg8-Ph_vOJ3JDCn_Oq2Eh)
+## B. Identity Assessment Diagram #####
+![Identity Assessment Diagram](https://lh3.googleusercontent.com/fHbVwEhM-HFGsHOQobxUYZ4U2g-S54Rw8TzHLgePW_ZOxa7E5i-uxlAsvTKYCR2EucP2fA4HkFGJmnAapob8lSZka6IVBegoDpR15kG36n7CMNaUuF3Eg8-Ph_vOJ3JDCn_Oq2Eh)
 
 ## C. Question Before #####
 The observer should inform the player what experience they are about to begin, give them any relevant information about the experience. 
