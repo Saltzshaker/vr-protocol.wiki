@@ -6,4 +6,4 @@
     - Install new driver if necessary
     - Reboot
 - Ensure sensors, Oculus, and some controller (Touch, gamepad, or Oculus remote) are plugged into the computer
-- Download and install the Oculus Setup
+- Download and install the [[Oculus Setup|https://www3.oculus.com/en-us/setup/]]
