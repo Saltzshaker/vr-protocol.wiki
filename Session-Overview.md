@@ -53,8 +53,11 @@ If the sound coming from the speakers is interfering with the player’s ability
 Each session will take approximately one hour. We recommend you do a minimum of two session per content / experience assessed. Each session is composed of four distinct sections:
 
 20 minutes - Before: Pre-playthrough interview
+
 15 minutes - During: First playthrough
+
 25 minutes - After: Post-playthrough interview 
+
 15 minutes - Optional: Empathy Reflection
 
 
