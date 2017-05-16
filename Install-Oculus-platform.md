@@ -1,4 +1,4 @@
-Install Oculus platform
+
 - Ensure graphics drivers are up to date
     - If unsure, type (windows) + r to pull up the run screen
     - Type dxdiag and click ok 
