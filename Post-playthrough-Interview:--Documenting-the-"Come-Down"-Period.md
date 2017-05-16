@@ -4,7 +4,7 @@ Our observations led us to conclude that most players experience a “come down�
 
 Immediately after the experience concludes and the player has removed their head-mounted display, ask the following questions. 
 
- - You just finished playing [experience name], how are you feeling?<sup>5</sup>
+ - You just finished playing _[experience name]_, how are you feeling?<sup>5</sup>
      - What are you feeling as you adjust from the virtual world to speaking with me?
      - Any bodily sensations you’re still feeling or mental adjustments you’re making?
  - What stood out to you about that experience?
