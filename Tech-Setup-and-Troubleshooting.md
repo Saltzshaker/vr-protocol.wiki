@@ -14,6 +14,7 @@ Below is a list of materials you’ll need to get started:
 * OBS Studio
 * Camera or Webcam
 
+_If you are a researcher who has experience with these or other tools, please contribute with details about your experiences here_
 ### Time Estimate #####
 
 Allow one to two days to prepare the testing area and work out any bugs with the tech setup. Through trial and error, we found the following to be ideal: a gaming PC, an Oculus, Voicemeeter for sound, and OBM for screen and player recording. An additional audio recorder should be used for recording interviews, such as Quicktime or Voice Memos on iPhone. 
