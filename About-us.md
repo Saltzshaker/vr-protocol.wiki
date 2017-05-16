@@ -12,6 +12,7 @@ _Masters Entertainment Technology 2018_
 
 Emily Saltz  
 _Masters HCI 2017_   
+[[Portfolio|http://www.saltzshaker.githubio/]]
 
 **Advisors**  
 Jessica Hammer  
