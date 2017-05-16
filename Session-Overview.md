@@ -1,0 +1,17 @@
+This protocol is designed for one facilitator (the observer) and one participant (the player). The room should be setup so that the lighthouses for the Oculus are set up on the opposite side of the room from the screen (figure 1). 
+
+### Player Position #####
+
+The player should sit in the chair, wear the headset, and face toward the lighthouses. 
+
+### Observer Position #####
+
+The observer should take one of the following positions:
+
+ - For a seated experience: 
+       - Sit facing the screen so that you can see both the screen and the Player’s face. 
+ - For a standing experience: 
+       - Stand outside the play area facing the screen so that you can see both the screen and the Player’s face.
+
+The observer should try to keep themselves positioned so that they can see the player’s face.
+If the sound coming from the speakers is interfering with the player’s ability to hear the audio from the headset, then the observer should put on headphones, but only in one ear so they can still hear the player.
