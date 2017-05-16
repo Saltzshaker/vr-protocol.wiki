@@ -4,9 +4,11 @@
 
 Ensure that the [Technical Setup](https://github.com/Saltzshaker/vr-protocol/wiki/Tech-Setup-and-Troubleshooting) is complete.
 
-![Physical Setup (figure 1).](https://lh6.googleusercontent.com/Sx1uBVwEu3QA18iQ2tnQbimoJrfYeMWF0NsMBJg1YxaCw1aGWBXKZ7sc0nXEbofc32cdwbTNDrC2TV8GUyOGtOkQqF01M3_llemjGl2aMOsDum9Joz_hehAaHLrIaDzNmT9P9mJB)
 
 ## Physical Setup ##### 
+
+![Physical Setup (figure 1).](https://lh6.googleusercontent.com/Sx1uBVwEu3QA18iQ2tnQbimoJrfYeMWF0NsMBJg1YxaCw1aGWBXKZ7sc0nXEbofc32cdwbTNDrC2TV8GUyOGtOkQqF01M3_llemjGl2aMOsDum9Joz_hehAaHLrIaDzNmT9P9mJB)
+
 This protocol is designed for one facilitator (the observer) and one participant (the player). The room should be setup so that the lighthouses for the Oculus are set up on the opposite side of the room from the screen (figure 1). 
 
 ### Player Position #####
