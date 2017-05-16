@@ -1,0 +1,1 @@
+[View and download this guide as a pdf.](https://drive.google.com/file/d/0ByoKchjIPDmod1ZSZ2p0UTJweTA/view?usp=sharing)
